@@ -32,23 +32,24 @@ That's all!
 7. Create new Pull Request
 
 # Branchology
-## V X.X.X
+### V X.X.X
 Branch with specific version of project (The latest version does not necessarily include all updated)
-## Master
+
+### Master
 Branch with all updates of project, but it doesn't necessarily have enough features to be a new version. (Propably not stable) 
 
-## feature/xxx
+### feature/xxx
 Branch with new feature actually adding to the project
 
 # Versionlogy
 
-## X.0
+### X.0
 X - number of version (Big updates)
 
-## 1.X
+### 1.X
 X - amout of small updates in main version
 
-## 1.1.X
+### 1.1.X
 X - amout of bug fixes in this version
 
 # License
