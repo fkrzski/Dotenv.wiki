@@ -1,10 +1,10 @@
 ## Multiple `.env` files
-```
+```shell
 # .env
 FOO=BAR
 ```
 
-```
+```shell
 # another.env
 BAR=FOO
 ```
@@ -17,7 +17,7 @@ echo getenv('FOO'); // Output: BAR
 echo getenv('BAR'); // Output: FOO
 ```
 ## Overwriting variables
-```
+```shell
 # .env
 FOO=BAR
 FOO=FOO
